@@ -1,0 +1,35 @@
+%YAML:1.0
+
+Camera.type: "PinHole"
+Camera.fx: 530.0
+Camera.fy: 530.0
+Camera.cx: 424.0
+Camera.cy: 240.0
+Camera.k1: 0.0
+Camera.k2: 0.0
+Camera.p1: 0.0
+Camera.p2: 0.0
+Camera.width: 848
+Camera.height: 480
+Camera.fps: 18
+Camera.RGB: 1
+Camera.imageScale: 1.0
+
+# FEATURE EXTRACTION TUNED FOR MOTION BLURRED IMAGES
+ORBextractor.nFeatures: 5000        # More features needed for blurred image robustness
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8             # More pyramid levels to find features across scales
+ORBextractor.iniThFAST: 20          # Higher threshold to get stronger features in blur
+ORBextractor.minThFAST: 7           # Higher minimum to filter weak unreliable features
+
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3
+Viewer.ViewpointX: 0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500
+Viewer.imageViewScale: 2

@@ -1,0 +1,101 @@
+- ros_topic_name: /clock
+  gz_topic_name:  /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /cmd_vel
+  gz_topic_name:  /model/tugbot/cmd_vel
+  ros_type_name: geometry_msgs/msg/Twist
+  gz_type_name: gz.msgs.Twist
+  direction: ROS_TO_GZ
+
+- ros_topic_name: /odom_gz
+  gz_topic_name:  /model/tugbot/odometry
+  ros_type_name: nav_msgs/msg/Odometry
+  gz_type_name: gz.msgs.Odometry
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /tf
+  gz_topic_name:  /model/tugbot/tf
+  ros_type_name: tf2_msgs/msg/TFMessage
+  gz_type_name: gz.msgs.Pose_V
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /joint_states
+  gz_topic_name:  /world/world_demo/model/tugbot/joint_state
+  ros_type_name: sensor_msgs/msg/JointState
+  gz_type_name: gz.msgs.Model
+  direction: GZ_TO_ROS
+
+# - ros_topic_name: /camera_back_image
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/camera_back/sensor/color/image
+#   ros_type_name: sensor_msgs/msg/Image
+#   gz_type_name: gz.msgs.Image
+#   direction: GZ_TO_ROS
+
+# - ros_topic_name: /camera_back_info
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/camera_back/sensor/color/camera_info
+#   ros_type_name: sensor_msgs/msg/CameraInfo
+#   gz_type_name: gz.msgs.CameraInfo
+#   direction: GZ_TO_ROS
+
+# - ros_topic_name: /camera_back_depth_image
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/camera_back/sensor/depth/depth_image
+#   ros_type_name: sensor_msgs/msg/Image
+#   gz_type_name: gz.msgs.Image
+#   direction: GZ_TO_ROS
+
+# - ros_topic_name: /camera_back_depth_info
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/camera_back/sensor/depth/camera_info
+#   ros_type_name: sensor_msgs/msg/CameraInfo
+#   gz_type_name: gz.msgs.CameraInfo
+#   direction: GZ_TO_ROS
+
+- ros_topic_name: /camera_image
+  gz_topic_name:  /world/world_demo/model/tugbot/link/camera_front/sensor/color/image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /camera_info
+  gz_topic_name:  /world/world_demo/model/tugbot/link/camera_front/sensor/color/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /camera_depth
+  gz_topic_name:  /world/world_demo/model/tugbot/link/camera_front/sensor/depth/depth_image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+
+# - ros_topic_name: /camera_front_depth_info
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/camera_front/sensor/depth/camera_info
+#   ros_type_name: sensor_msgs/msg/CameraInfo
+#   gz_type_name: gz.msgs.CameraInfo
+#   direction: GZ_TO_ROS
+
+- ros_topic_name: /imu
+  gz_topic_name:  /world/world_demo/model/tugbot/link/imu_link/sensor/imu/imu
+  ros_type_name: sensor_msgs/msg/Imu
+  gz_type_name: gz.msgs.IMU
+  direction: GZ_TO_ROS
+
+# - ros_topic_name: /lidar/front
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/scan_front/sensor/scan_front/scan
+#   ros_type_name: sensor_msgs/msg/LaserScan
+#   gz_type_name: gz.msgs.LaserScan
+#   direction: GZ_TO_ROS
+
+# - ros_topic_name: /lidar/back
+#   gz_topic_name:  /world/world_demo/model/tugbot/link/scan_back/sensor/scan_back/scan
+#   ros_type_name: sensor_msgs/msg/LaserScan
+#   gz_type_name: gz.msgs.LaserScan
+#   direction: GZ_TO_ROS  
+
+- ros_topic_name: /scan
+  gz_topic_name:  /world/world_demo/model/tugbot/link/scan_omni/sensor/scan_omni/scan
+  ros_type_name: sensor_msgs/msg/LaserScan
+  gz_type_name: gz.msgs.LaserScan
+  direction: GZ_TO_ROS

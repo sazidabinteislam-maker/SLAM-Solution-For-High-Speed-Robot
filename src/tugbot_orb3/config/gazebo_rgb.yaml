@@ -1,0 +1,35 @@
+%YAML:1.0
+
+Camera.type: "PinHole"
+Camera.fx: 616.9238090515137
+Camera.fy: 616.9237518310547
+Camera.cx: 424.0
+Camera.cy: 240.0
+Camera.k1: 0.0
+Camera.k2: 0.0
+Camera.p1: 0.0
+Camera.p2: 0.0
+Camera.width: 848
+Camera.height: 480
+Camera.fps: 30
+Camera.RGB: 1
+Camera.imageScale: 1.0
+
+# BALANCED FEATURE EXTRACTION FOR SIMULATION
+ORBextractor.nFeatures: 5000        # More features for robust tracking
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 4
+ORBextractor.iniThFAST: 20          # Higher threshold = quality features
+ORBextractor.minThFAST: 7           # Reasonable minimum threshold
+
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3
+Viewer.ViewpointX: 0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500
+Viewer.imageViewScale: 2
